@@ -134,6 +134,37 @@ h2{
     font-size:2em;
 }
 
+#projects article h4{
+    margin: 1.25rem 0 .25rem;
+    font-size: 1.15rem;
+}
+
+#projects article.case-study{
+    min-width: 0;
+}
+
+#projects .project-summary,
+#projects article p,
+#projects figcaption{
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+#projects .project-figure{
+    margin: 1rem 0;
+}
+
+#projects .project-figure a{
+    display: block;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+#projects figcaption{
+    margin-top: .5rem;
+    font-style: italic;
+}
+
 #projects article > a{
     display:block;
     aspect-ratio: 16/9;
