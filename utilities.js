@@ -1,13 +1,5 @@
-
-
-function clickOMatic() {
-    alert('Hello');
-}
-
-const click = document.getElementById('click');
-click.addEventListener('click', clickOMatic);
-
 const themeToggle = document.getElementById('theme-toggle');
+
 const themes = {
     dark: {
         background: '#050505',
@@ -17,10 +9,10 @@ const themes = {
         colorScheme: 'dark'
     },
     light: {
-        background: '#F8F9FA',
-        text: '#004B23',
-        secondaryBackground: '#CED4DA',
-        accentShadow: 'rgba(0, 75, 35, .65)',
+        background: '#fdfcf8',
+        text: '#31572C',
+        secondaryBackground: '#ede8d9',
+        accentShadow: 'rgba(49, 87, 44, .35)',
         colorScheme: 'light'
     }
 };
@@ -28,6 +20,7 @@ const themes = {
 function applyTheme(theme) {
     const palette = themes[theme];
     const root = document.documentElement;
+
     root.style.setProperty('--primary-bg', palette.background);
     root.style.setProperty('--primary-text', palette.text);
     root.style.setProperty('--secondary-text', palette.text);
@@ -36,43 +29,19 @@ function applyTheme(theme) {
     root.style.setProperty('--accent-shadow', palette.accentShadow);
     root.style.setProperty('color-scheme', palette.colorScheme);
     document.body.dataset.theme = theme;
-    document.querySelectorAll('nav, #projects article').forEach((element) => {
-        element.style.boxShadow = theme === 'light'
-            ? '0 5px 12px 3px rgba(0, 75, 35, .65)'
-            : '';
-    });
+
+    document.querySelector('meta[name="theme-color"]').setAttribute('content', palette.background);
     themeToggle.textContent = `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`;
     themeToggle.setAttribute('aria-pressed', String(theme === 'light'));
+    localStorage.setItem('portfolio-theme', theme);
+}
+
+const savedTheme = localStorage.getItem('portfolio-theme');
+if (savedTheme === 'light' || savedTheme === 'dark') {
+    applyTheme(savedTheme);
 }
 
 themeToggle.addEventListener('click', () => {
     const nextTheme = document.body.dataset.theme === 'dark' ? 'light' : 'dark';
     applyTheme(nextTheme);
 });
-
-function initializeScrollReveal() {
-    if (typeof window.ScrollReveal !== 'function') {
-        console.warn('ScrollReveal did not load; reveal animations are disabled.');
-        return;
-    }
-
-    window.ScrollReveal().reveal('#logo, #portfolio h1, #about, #projects article, #contact', {
-        delay: 150,
-        distance: '18px',
-        duration: 650,
-        interval: 100,
-        origin: 'bottom'
-    });
-}
-
-const scrollRevealScript = document.getElementById('scroll-reveal');
-if (typeof window.ScrollReveal === 'function') {
-    initializeScrollReveal();
-} else if (scrollRevealScript) {
-    scrollRevealScript.addEventListener('load', initializeScrollReveal, { once: true });
-    scrollRevealScript.addEventListener('error', () => {
-        console.warn('ScrollReveal failed to load; reveal animations are disabled.');
-    }, { once: true });
-} else {
-    console.warn('ScrollReveal script is missing; reveal animations are disabled.');
-}

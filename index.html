@@ -4,63 +4,88 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Samuel Hoyt">
-    <meta name="theme-color" content="#FFFFFF">
-    <meta name="description" content="Samuel Hoyt's personal website showcasing web design and development projects.">
+    <meta name="theme-color" content="#050505">
+    <meta name="description" content="Samuel Hoyt's portfolio featuring web design, IT, and cybersecurity work.">
     <link rel="stylesheet" href="style.css">
-    <title>My Project</title>
-    <script defer src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.js"></script>
+    <title>Samuel Hoyt | Web Design and Cybersecurity Portfolio</title>
     <script defer src="utilities.js"></script>
 </head>
-
 <body data-theme="dark">
-    <h1>My Project</h1>
-    <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">Switch to light mode</button>
-    <button id="click">Click Here!</button>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header>
-        <a id="logo" href="/"><img src="images/MSU_Beaumont_Tower.jpg" alt="MSU Beaumont Tower"></a>
-        <p><strong>Beaumont Tower</strong> - marks the site of College Hall, the first building on the Michigan State University campus. College Hall wasn't built properly and was eventually demolished after two walls collapsed. The tower was named in honor of John Beaumont, a significant benefactor of the university. This information can be found at <a href="https://d.lib.msu.edu/otb-bt">Michigan State University libraries</a>.</p>
-        <nav id="menu" class="wayfinder">
-
+        <a id="logo" href="#main-content" aria-label="Samuel Hoyt home">
+            <img src="images/MSU_Beaumont_Tower.jpg"
+                 alt="Michigan State University's Beaumont Tower"
+                 width="960"
+                 height="640">
+        </a>
+        <p><strong>Beaumont Tower</strong> marks the site of College Hall, the first building on the Michigan State University campus. College Hall was not built properly and was eventually demolished after two walls collapsed. The tower was named in honor of John Beaumont, a significant benefactor of the university. This information can be found at <a href="https://d.lib.msu.edu/otb-bt">Michigan State University Libraries</a>.</p>
+        <nav id="menu" aria-label="Primary navigation">
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+            Switch to light mode
+        </button>
     </header>
-    <main>
-        <section id="portfolio"> 
-            <a href="#"><img src="images/Portfolio_Photo_option_2.JPEG" alt="Portfolio_photo"></a>
-            <h1>I am a novice web designer, aspiring IT or cybersecurity guy , and a student currently based in Michigan.</h1>
+
+    <main id="main-content">
+        <section id="portfolio" aria-labelledby="portfolio-heading">
+            <img src="images/Portfolio_Photo_option_2.JPEG"
+                 alt="Samuel Hoyt"
+                 width="800"
+                 height="1067"
+                 fetchpriority="high">
+            <h1 id="portfolio-heading">Aspiring IT and cybersecurity professional based in Michigan.</h1>
         </section>
-        <section id="about">
-            <h2>About</h2>
-            <p>I am  MI 349 student and I am learning to make static websites, the basics of web deveopment, and web design. Im currently a student in the <a href="https://comartsci.msu.edu/">Communication Arts and Sciences department</a> here at Michigan state University as a Information Science major. Over the course of my college career, I have managed to maintain a 3.541 GPA. <time datetime="2026-12-18">I am a senior graduating this Fall.</time> Before attending Michigan State, I was a student at Houston community college in Houston, Texas. After graduating I hope to go into the IT or cybersecurity industry. Ive always been curious about how computers work, how they communicate with each other, what kinds of cyber attacks there are, how to fix these issues when they arise. I have been pursuing certifications like CompTias Network+. I plan to pursue A+ and Security+ in the near future. Im not just pursuing these to look better for employers, but to expand my knowledge on something I've always been curious about. </p>
-            <p>In my spare time I enjoy playing video games and watching sports like american football and baseball. My favorite teams are the Houston Astros and Texans for the professional leagues and for college sports I support our Michigan State Spartans along with being a childhood fan of the Oklahoma Sooners. I grew up in Houston, Texas and am the youngest of five children.</p>
+
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About</h2>
+            <p>I am a Michigan State University student majoring in Information Science and an emerging web designer. I am building a strong foundation in static web development, responsive design, IT, and cybersecurity.</p>
+            <p>I maintain a 3.541 GPA and am pursuing CompTIA certifications, including Network+, A+, and Security+. I am interested in how computer networks work, how to diagnose problems, and how to protect systems from cyber threats.</p>
+            <p>In my spare time, I enjoy playing video games and watching American football and baseball. I support the Houston Astros and Texans, as well as the Michigan State Spartans.</p>
         </section>
-        <section id="projects">
-            <h2>Projects</h2>
+
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
             <article>
                 <h3>Hello World Site</h3>
-                <p>Basic statc website.</p>
-                <a id="HelloWorld" href="#"><img src="images/Hello_world.png" alt="Hello_world"></a>
+                <p>A basic static website created while learning HTML and CSS fundamentals.</p>
+                <a id="HelloWorld" href="images/Hello_world.png" aria-label="View Hello World Site project image">
+                    <img src="images/Hello_world.png"
+                         alt="Screenshot of the Hello World website"
+                         width="800"
+                         height="600"
+                         loading="lazy">
+                </a>
             </article>
             <article>
                 <h3>Jbbns</h3>
-                <p>Image storage website</p>
-                <a id ="JBBNS" href="#"><img src="images/JBBNS.png" alt="JBBNS"></a>
+                <p>An image-storage website focused on presenting visual content clearly.</p>
+                <a id="JBBNS" href="images/JBBNS.png" aria-label="View Jbbns project image">
+                    <img src="images/JBBNS.png"
+                         alt="Screenshot of the Jbbns image website"
+                         width="800"
+                         height="600"
+                         loading="lazy">
+                </a>
             </article>
         </section>
-        <section id="contact">
-            <h2>Contact</h2>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
             <address>
-                <p>hoytsamu@msu.edu</p>
+                <a href="mailto:hoytsamu@msu.edu">hoytsamu@msu.edu</a>
             </address>
         </section>
     </main>
+
     <footer>
-        <p>Copyright &copy; 2026 Samuel Hoyt</p>
+        <p>&copy; 2026 Samuel Hoyt</p>
     </footer>
 </body>
 </html>

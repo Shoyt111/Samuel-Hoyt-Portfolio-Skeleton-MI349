@@ -25,12 +25,24 @@ body{
     background: var(--primary-bg);
     color: var(--primary-text);
     margin: 0;
-    margin-top: 0px;
-    margin-right: 0px;
-    margin-bottom: 0px;
-    margin-left: 0px;
     border-top: 0px solid var(--secondary-text);
     transition: background-color .25s ease, color .25s ease;
+}
+
+.skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -5rem;
+    z-index: 100;
+    padding: .75rem 1rem;
+    background: var(--primary-bg);
+    color: var(--primary-text);
+    border: 2px solid var(--primary-text);
+    border-radius: 6px;
+}
+
+.skip-link:focus {
+    top: 1rem;
 }
 
 *{
@@ -171,7 +183,7 @@ nav{
 }
 
 .theme-toggle:focus-visible,
-#click:focus-visible{
+a:focus-visible{
     outline: 3px solid var(--primary-text);
     outline-offset: 3px;
 }
@@ -207,39 +219,75 @@ nav ul li a{
     display: inline-block;
 }
 
-
-
-#menu{
-    background: var(--secondary-bg);
-}
-
 body[data-theme="light"] #projects article,
 body[data-theme="light"] nav{
     box-shadow: 0 5px 12px 3px rgba(0, 75, 35, .65);
 }
 
-a{
-     color: var(--secondary-text);
+a {
+    color: var(--secondary-text);
 }
 
 header{
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1rem;
     text-align: center;
     padding: 0 var(--page-margin);
 }
 
+@media (min-width: 600px){
+    header{
+        grid-template-columns: 8rem 1fr auto;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    header > #logo {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    header > p {
+        grid-column: 2;
+        grid-row: 1;
+        text-align: left;
+        margin: 1rem 0;
+    }
+
+    header > nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+
+    header > .theme-toggle {
+        grid-column: 3;
+        grid-row: 1;
+    }
+}
+
+#logo {
+    display: block;
+    width: 8rem;
+}
+
 #logo img{
-   width: 20%;
-   height: 100%; 
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+header nav {
+    width: 100%;
 }
 
 #logo img:hover {
-    transform: scale(1.1)
+    transform: scale(1.1);
 }
 
 nav{
     display: block;
-    unicode-bidi: isolate;
-    grid-column: span 5 / span 5;
 }
 
 p{
@@ -311,16 +359,14 @@ main {
 #portfolio img{
     display: block;
     width: 100%;
+    max-width: 22rem;
     height: auto;
     border: 4px solid var(--secondary-bg);
     border-radius: 12px;
 }
 
-#JBBNS img{
-    width: 100%;
-}
-
-#Hello_World img{
+#JBBNS img,
+#HelloWorld img{
     width: 100%;
 }
 
@@ -399,4 +445,16 @@ main {
 
 footer{
     text-align: center;
+    padding: 1rem var(--page-margin);
+    border-top: 1px solid var(--secondary-bg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
 }
