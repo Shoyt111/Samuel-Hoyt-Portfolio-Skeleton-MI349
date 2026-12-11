@@ -6,6 +6,10 @@
     <meta name="author" content="Samuel Hoyt">
     <meta name="theme-color" content="#050505">
     <meta name="description" content="Samuel Hoyt's portfolio featuring web design, IT, and cybersecurity work.">
+    <meta property="og:title" content="Samuel Hoyt | Web Design and Cybersecurity Portfolio">
+    <meta property="og:description" content="Information Science student and emerging web, IT, and cybersecurity professional in Michigan.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/Portfolio_Photo_option_2.JPEG">
     <link rel="stylesheet" href="style.css">
     <title>Samuel Hoyt | Web Design and Cybersecurity Portfolio</title>
     <script defer src="utilities.js"></script>
@@ -17,10 +21,10 @@
         <a id="logo" href="#main-content" aria-label="Samuel Hoyt home">
             <img src="images/MSU_Beaumont_Tower.jpg"
                  alt="Michigan State University's Beaumont Tower"
-                 width="960"
-                 height="640">
+                 width="250"
+                 height="401">
         </a>
-        <p><strong>Beaumont Tower</strong> - marks the site of College Hall, the first building on the Michigan State University campus. College Hall wasn't built properly and was eventually demolished after two walls collapsed. The tower was named in honor of John Beaumont, a significant benefactor of the university. This information can be found at <a href="https://d.lib.msu.edu/otb-bt">Michigan State University libraries</a>.</p>
+        <p class="site-identity"><strong>Samuel Hoyt</strong><span>Information Science student</span></p>
         <nav id="menu" aria-label="Primary navigation">
             <ul>
                 <li><a href="#about">About</a></li>
@@ -37,70 +41,78 @@
         <section id="portfolio" aria-labelledby="portfolio-heading">
             <img src="images/Portfolio_Photo_option_2.JPEG"
                  alt="Samuel Hoyt"
-                 width="800"
-                 height="1067"
+                 width="2016"
+                 height="1512"
                  fetchpriority="high">
-            <h1 id="portfolio-heading">I am a novice web designer, aspiring IT or cybersecurity professional, and a student currently based in Michigan.</h1>
+            <div class="hero-copy">
+                <p class="eyebrow">Web design · IT · cybersecurity</p>
+                <h1 id="portfolio-heading">Attempting to build clear digital experiences and practical technical skills.</h1>
+                <p class="hero-summary">I am an Information Science student at Michigan State University, preparing for work in IT and cybersecurity.</p>
+                <a class="hero-link" href="#projects">View selected work <span aria-hidden="true">→</span></a>
+            </div>
         </section>
 
         <section id="about" aria-labelledby="about-heading">
             <h2 id="about-heading">About</h2>
-            <p>I am an MI 349 student learning to make static websites, the basics of web development, and web design. I'm currently a student in the <a href="https://comartsci.msu.edu/">Communication Arts and Sciences department</a> at Michigan State University as an Information Science major. Over the course of my college career, I have maintained a 3.541 GPA. <time datetime="2026-12-18">I am a senior graduating this fall.</time></p>
-            <p>Before attending Michigan State, I was a student at Houston Community College in Houston, Texas. After graduating, I hope to go into the IT or cybersecurity industry. I've always been curious about how computers work and communicate with each other, what kinds of cyber attacks there are, and how to fix these issues when they arise.</p>
-            <p>I have been pursuing certifications like CompTIA Network+. I plan to pursue A+ and Security+ in the near future. I'm not just pursuing these to look better for employers, but to expand my knowledge about something I've always been curious about.</p>
-            <p>In my spare time, I enjoy playing video games and watching sports like American football and baseball. My favorite professional teams are the Houston Astros and Texans, and for college sports, I support the Michigan State Spartans along with being a childhood fan of the Oklahoma Sooners. I grew up in Houston, Texas, and am the youngest of five children.</p>
+            <p>I am a novice web designer and an Information Science student at Michigan State University in the <a href="https://comartsci.msu.edu/">College of Communication Arts and Sciences</a>. I am learning the basics of web development and web design, including HTML, CSS, accessibility, and responsive layouts. Across my college career, I have maintained a 3.541 GPA.</p>
+            <p>Before attending Michigan State, I was a student at Houston Community College in Houston, Texas. My interest in IT and cybersecurity comes from wanting to understand how computers work and communicate, which kinds of cyber attacks exist, and how technical problems can be diagnosed and resolved. I am actively looking for opportunities in IT or cybersecurity where I can contribute, learn, and grow.</p>
+            <p>I have been pursuing certifications such as CompTIA Network+ and plan to pursue A+ and Security+ in the near future. These certifications support my career goals, but they are also a way to expand my knowledge of a field I have always been curious about.</p>
+            <p>In my spare time, I enjoy playing video games and watching football and baseball. My favorite professional teams are the Houston Astros and Texans, and I support the Michigan State Spartans in college sports. I grew up in Houston, Texas, and am the youngest of five children.</p>
         </section>
 
         <section id="projects" aria-labelledby="projects-heading">
             <h2 id="projects-heading">Projects</h2>
             <article class="case-study">
+                <p class="project-index">01 / Foundation</p>
                 <h3>Hello World Site</h3>
-                <p class="project-summary">A basic static website created to practice HTML structure, CSS styling, accessibility, and responsive design.</p>
+                <p class="project-summary">A semantic, responsive static site developed to establish a dependable front-end foundation.</p>
                 <figure class="project-figure">
                     <a id="HelloWorld" href="images/Hello_world.png" aria-label="View a full-size screenshot of the Hello World Site">
                         <img src="images/Hello_world.png"
                              alt="Screenshot of the Hello World website"
-                             width="800"
-                             height="600"
+                             width="2148"
+                             height="1402"
                              loading="lazy">
                     </a>
                     <figcaption>Figure 1: Final Hello World website layout.</figcaption>
                 </figure>
-                <h4>Process</h4>
-                <p>Planned the page structure with semantic headings and content sections.</p>
-                <p>Built the layout in HTML, then added styles for typography and spacing.</p>
-                <p>Tested keyboard navigation, image alternatives, and small-screen layouts.</p>
-                <h4>Tools</h4>
-                <p>HTML, CSS, and browser developer tools.</p>
-                <h4>Outcome</h4>
-                <p>Produced a usable, responsive website that established a foundation for later portfolio projects.</p>
+                <div class="project-details">
+                    <h4>Process</h4>
+                    <p>Structured content with semantic HTML, applied a responsive CSS layout, and tested keyboard navigation and image descriptions.</p>
+                    <h4>Tools</h4>
+                    <p>HTML, CSS, and browser developer tools.</p>
+                    <h4>Outcome</h4>
+                    <p>Established reusable patterns for accessible headings, spacing, and responsive presentation.</p>
+                </div>
             </article>
             <article class="case-study">
-                <h3>Jbbns</h3>
-                <p class="project-summary">An image-storage website focused on organizing visual content and presenting it clearly.</p>
+                <p class="project-index">02 / Information design</p>
+                <h3>JBBNS</h3>
+                <p class="project-summary">An image-focused website designed to make visual content easy to scan and navigate.</p>
                 <figure class="project-figure">
                     <a id="JBBNS" href="images/JBBNS.png" aria-label="View a full-size screenshot of Jbbns">
                         <img src="images/JBBNS.png"
                              alt="Screenshot of the Jbbns image website"
-                             width="800"
-                             height="600"
+                             width="2524"
+                             height="1383"
                              loading="lazy">
                     </a>
                     <figcaption>Figure 2: Final Jbbns image gallery layout.</figcaption>
                 </figure>
-                <h4>Process</h4>
-                <p>Defined the goal of the site and organized the image content.</p>
-                <p>Created a simple information hierarchy with clear labels and navigation.</p>
-                <p>Reviewed the grid and image sizing at different screen widths.</p>
-                <h4>Tools</h4>
-                <p>HTML, CSS, image assets, and browser developer tools.</p>
-                <h4>Outcome</h4>
-                <p>Created a clear image-focused experience that balances content, spacing, and visual hierarchy.</p>
+                <div class="project-details">
+                    <h4>Process</h4>
+                    <p>Organized image content around a clear hierarchy, designed a scalable grid, and checked composition at multiple screen widths.</p>
+                    <h4>Tools</h4>
+                    <p>HTML, CSS, image assets, and browser developer tools.</p>
+                    <h4>Outcome</h4>
+                    <p>Produced a clean visual experience that balances concise labeling, consistent spacing, and image fidelity.</p>
+                </div>
             </article>
         </section>
 
         <section id="contact" aria-labelledby="contact-heading">
             <h2 id="contact-heading">Contact</h2>
+            <p>Interested in IT, cybersecurity, or web opportunities? Let’s start a conversation.</p>
             <address>
                 <a href="mailto:hoytsamu@msu.edu">hoytsamu@msu.edu</a>
             </address>
@@ -109,6 +121,8 @@
 
     <footer>
         <p>&copy; 2026 Samuel Hoyt</p>
+        <p class="credits"><strong>Image credits:</strong> Personal portrait and project screenshots are owned by Samuel Hoyt. Beaumont Tower photo from <a href="https://d.lib.msu.edu/otb-bt">Michigan State University Libraries</a>.</p>
+        <p class="ai-disclosure"><strong>AI disclosure:</strong> GitHub Copilot with VS Code assistance was used for code review and copy editing. Suggestions were reviewed and revised by Samuel Hoyt.</p>
     </footer>
 </body>
 </html>
