@@ -35,7 +35,6 @@ function applyTheme(theme) {
 
     document.querySelector('meta[name="theme-color"]').setAttribute('content', palette.background);
     themeToggle.textContent = `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`;
-    themeToggle.setAttribute('aria-pressed', String(theme === 'light'));
     localStorage.setItem('portfolio-theme', theme);
 }
 

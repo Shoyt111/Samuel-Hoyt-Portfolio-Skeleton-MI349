@@ -208,7 +208,8 @@ h2{
 
 #projects .project-figure a{
     display: block;
-    overflow: visible;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
 }
 
 #projects figcaption{
@@ -225,7 +226,9 @@ h2{
 #projects img {
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
 }
 
 nav{
