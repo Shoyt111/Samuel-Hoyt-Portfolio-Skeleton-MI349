@@ -1,9 +1,10 @@
 # semantic-html-portfolio-skeleton-samuel-hoyt
-- I created this porfolio site for my MI 349 web development class. 
+ I created this porfolio site for my MI 349 web development class. 
 
 This website contains:
 The site features a top border that changes with the light or dark theme, navigation links to each section, and a portrait with a short goal message and introduction. It also includes an About section covering my background, education, hobbies, and career goals; project case studies describing their process, tools, and outcomes; and contact information with an invitation to connect.
 
+The site also includes a light/dark theme switch that remembers your choice, responsive layouts, and accessibility features such as a skip link, visible keyboard focus, and reduced-motion support.
 
 
 ## Samuel Hoyt Portfolio Page Setup and Deployment 
