@@ -113,8 +113,8 @@ h2{
     font-size: clamp(1.8rem, 5vw, 3rem);
     font-family: var(--font-display);
     font-weight: 700;
-    border-bottom: 1px solid var(--secondary-bg);
-    padding-bottom: 1rem;
+    border-bottom: 5px solid var(--secondary-bg);
+    padding-bottom: .65rem;
 }
 
 .project-index,
@@ -162,7 +162,7 @@ h2{
     border-radius: 4px;
     background: var(--secondary-bg);
     box-shadow: none;
-    border: 1px solid var(--secondary-text);
+    border: 2px solid var(--secondary-text);
 }
 
 #projects article h3{
@@ -235,7 +235,7 @@ nav{
     background: var(--secondary-bg);
     text-align: center;
     margin: 1rem 0;
-    border: 1px solid var(--secondary-text);
+    border: 2px solid var(--secondary-text);
     border-radius: 4px;
     box-shadow: none;
 }
@@ -479,7 +479,7 @@ main {
     min-height: 12rem;
     background: var(--secondary-bg);
     color: var(--secondary-text);
-    border: 1px solid var(--secondary-text);
+    border: 2px solid var(--secondary-text);
     border-radius: 4px;
 }
 
@@ -572,7 +572,7 @@ footer .ai-disclosure {
     gap: 1rem;
     margin: 1.25rem 0 1.75rem;
     padding: clamp(1.25rem, 4vw, 2.25rem);
-    border: 1px solid var(--secondary-text);
+    border: 2px solid var(--secondary-text);
     border-radius: 4px;
     background: var(--secondary-bg);
 }
