@@ -37,11 +37,17 @@
 
     <main id="main-content">
         <section id="portfolio" aria-labelledby="portfolio-heading">
-            <img src="images/Portfolio_Photo_option_2.JPEG"
-                 alt="Samuel Hoyt"
-                 width="2016"
-                 height="1512"
-                 fetchpriority="high">
+            <picture>
+                <source type="image/webp"
+                        srcset="images/optimized/portrait-400.webp 400w,
+                                images/optimized/portrait.webp 900w"
+                        sizes="(min-width: 24rem) 22rem, calc(100vw - 2rem)">
+                <img src="images/Portfolio_Photo_option_2.JPEG"
+                     alt="Samuel Hoyt"
+                     width="900"
+                     height="1200"
+                     fetchpriority="high">
+            </picture>
             <div class="hero-copy">
                 <p class="eyebrow">Web design · IT · cybersecurity</p>
                 <h1 id="portfolio-heading">Building clear digital experiences and practical technical skills.</h1>
@@ -57,11 +63,17 @@
             <p>I have been pursuing certifications such as CompTIA Network+ and plan to pursue A+ and Security+ in the near future. These certifications support my career goals, but they are also a way to expand my knowledge of a field I have always been curious about.</p>
             <p>In my spare time, I enjoy playing video games and watching football and baseball. My favorite professional teams are the Houston Astros and Texans, and I support the Michigan State Spartans in college sports. I grew up in Houston, Texas, and am the youngest of five children.</p>
             <figure class="campus-note">
-                <img src="images/MSU_Beaumont_Tower.jpg"
-                     alt="Michigan State University's Beaumont Tower"
-                     width="250"
-                     height="401"
-                     loading="lazy">
+                <picture>
+                    <source type="image/webp"
+                            srcset="images/optimized/beaumont-176.webp 176w,
+                                    images/optimized/beaumont.webp 250w"
+                            sizes="5.5rem">
+                    <img src="images/MSU_Beaumont_Tower.jpg"
+                         alt="Michigan State University's Beaumont Tower"
+                         width="250"
+                         height="401"
+                         loading="lazy">
+                </picture>
                 <figcaption><strong>Michigan State University</strong><br>Beaumont Tower marks the site of the campus's first building, College Hall.</figcaption>
             </figure>
         </section>
@@ -71,23 +83,29 @@
             <article class="case-study">
                 <p class="project-index">01 / Foundation</p>
                 <h3>Hello World Site</h3>
-                <p class="project-summary">A semantic, responsive static site developed to establish a dependable front-end foundation.</p>
+                <p class="project-summary">A static personal site that introduces me through a short bio, a list of favorites, personal goals, and an MSU campus feature.</p>
                 <figure class="project-figure">
                     <a id="HelloWorld" href="images/Hello_world.png" aria-label="View a full-size screenshot of the Hello World Site">
-                        <img src="images/Hello_world.png"
-                             alt="Screenshot of the Hello World website"
-                             width="2148"
-                             height="1402"
-                             loading="lazy">
+                        <picture>
+                            <source type="image/webp"
+                                    srcset="images/optimized/hello-world-640.webp 640w,
+                                            images/optimized/hello-world.webp 1280w"
+                                    sizes="(min-width: 600px) 50vw, calc(100vw - 4.5rem)">
+                            <img src="images/Hello_world.png"
+                                 alt="Screenshot showing a personal introduction, favorites and goals lists, and an MSU campus photo"
+                                 width="2148"
+                                 height="1402"
+                                 loading="lazy">
+                        </picture>
                     </a>
-                    <figcaption>Figure 1: Final Hello World website layout.</figcaption>
+                    <figcaption>A single page bringing the my introduction, interests, goals, and campus photo together.</figcaption>
                 </figure>
                 <div class="project-details">
                     <h4>Process</h4>
                     <ul>
-                        <li>Structured content with semantic HTML.</li>
-                        <li>Applied a responsive CSS layout.</li>
-                        <li>Tested keyboard navigation and image descriptions.</li>
+                        <li>Grouped the introduction, interests, and goals under separate headings.</li>
+                        <li>Used lists to make favorites and goals easy to scan.</li>
+                        <li>Paired the campus photo with a direct link to MSU.</li>
                     </ul>
                     <h4>Tools</h4>
                     <ul>
@@ -95,29 +113,35 @@
                         <li>Browser developer tools</li>
                     </ul>
                     <h4>Outcome</h4>
-                    <p>Established reusable patterns for accessible headings, spacing, and responsive presentation.</p>
+                    <p>Created a compact introduction that brings personal details and campus content together in one page.</p>
                 </div>
             </article>
             <article class="case-study">
                 <p class="project-index">02 / Information design</p>
                 <h3>JBBNS</h3>
-                <p class="project-summary">An image-focused website designed to make visual content easy to scan and navigate.</p>
+                <p class="project-summary">JBBNS presents a personal photo storage site with a display of whats already bee.</p>
                 <figure class="project-figure">
                     <a id="JBBNS" href="images/JBBNS.png" aria-label="View a full-size screenshot of Jbbns">
-                        <img src="images/JBBNS.png"
-                             alt="Screenshot of the Jbbns image website"
-                             width="2524"
-                             height="1383"
-                             loading="lazy">
+                        <picture>
+                            <source type="image/webp"
+                                    srcset="images/optimized/jbbns-640.webp 640w,
+                                            images/optimized/jbbns.webp 1280w"
+                                    sizes="(min-width: 600px) 50vw, calc(100vw - 4.5rem)">
+                            <img src="images/JBBNS.png"
+                                 alt="Screenshot of the JBBNS photo page with My Photos and All Photos views, upload controls, and a gallery"
+                                 width="2524"
+                                 height="1383"
+                                 loading="lazy">
+                        </picture>
                     </a>
-                    <figcaption>Figure 2: Final Jbbns image gallery layout.</figcaption>
+                    <figcaption>Photo views and upload controls sit above the image gallery.</figcaption>
                 </figure>
                 <div class="project-details">
                     <h4>Process</h4>
                     <ul>
-                        <li>Organized image content around a clear hierarchy.</li>
-                        <li>Designed a scalable image grid.</li>
-                        <li>Checked composition at multiple screen widths.</li>
+                        <li>Placed the JBBNS mark and signed-in greeting in the page header.</li>
+                        <li>Separated “My Photos” and “All Photos” navigation from the gallery.</li>
+                        <li>Positioned the file picker and upload control above the image grid.</li>
                     </ul>
                     <h4>Tools</h4>
                     <ul>
@@ -126,7 +150,7 @@
                         <li>Browser developer tools</li>
                     </ul>
                     <h4>Outcome</h4>
-                    <p>Produced a clean visual experience that balances concise labeling, consistent spacing, and image fidelity.</p>
+                    <p>The page brings photo browsing and upload controls together, with the gallery as its main visual focus.</p>
                 </div>
             </article>
         </section>

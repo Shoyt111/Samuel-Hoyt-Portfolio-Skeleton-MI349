@@ -212,6 +212,12 @@ h2{
     overflow: hidden;
 }
 
+#projects .project-figure picture{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
 #projects figcaption{
     margin-top: .5rem;
     font-style: italic;
@@ -455,11 +461,17 @@ main {
 }
 
 
-#portfolio img{
+#portfolio > picture{
     display: block;
     width: 100%;
     max-width: 22rem;
+}
+
+#portfolio img{
+    display: block;
+    width: 100%;
     height: auto;
+    aspect-ratio: 3 / 4;
     object-fit: contain;
     object-position: top center;
     border: 2px solid var(--secondary-text);
@@ -597,6 +609,12 @@ footer .ai-disclosure {
     height: 5.5rem;
     border-radius: 3px;
     object-fit: cover;
+}
+
+#about .campus-note picture {
+    display: block;
+    width: 5.5rem;
+    height: 5.5rem;
 }
 
 #about .campus-note figcaption {
