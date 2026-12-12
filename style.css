@@ -208,8 +208,12 @@ h2{
 
 #projects .project-figure a{
     display: block;
-    aspect-ratio: 4 / 3;
-    overflow: hidden;
+    overflow: visible;
+}
+
+#projects .project-figure img{
+    height: auto;
+    object-fit: contain;
 }
 
 #projects figcaption{
