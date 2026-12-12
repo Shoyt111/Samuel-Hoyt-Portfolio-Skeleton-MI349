@@ -516,7 +516,8 @@ main {
     #contact > p {
         grid-column: 2 / -1;
         grid-row: 2;
-        max-width: 28rem;
+        max-width: none;
+        width: 100%;
         margin: 0;
     }
 }
@@ -539,6 +540,19 @@ main {
 #contact a{
     color: var(--secondary-text);
     font-weight: bold;
+}
+
+#contact address a {
+    display: block;
+    width: fit-content;
+}
+
+#contact .email-separator {
+    display: block;
+    margin: 1rem 0;
+    font-size: .95rem;
+    font-weight: 700;
+    letter-spacing: .08em;
 }
 
 #contact .copyright{
