@@ -16,12 +16,13 @@ This website contains:
 - Project/index.html contains links to MSU websites.
 - index.html is used as the sites homepage.
 - Beaumont Tower photo used on page: [Wikimedia Commons source and license information](https://commons.wikimedia.org/wiki/File:MSU_Beaumont_Tower.jpg)
+- README.md - Project documentation
 
 
 ## AI Use
 - Idea suggestions on how to improve my site.
 - I used AI for suggestions on how to complete tasks only when I couldn't get it to work on my own.
-- Got advice for design refinements to make the site more professional looking.
+- Got suggestions for design refinements to make the site more professional looking.
 - It suggested bullet points for the case study.
 - With some coding assistance from AI I was eventually able to code ARIA labels.
 - Assisted with photo fixing where words were getting cut off.
