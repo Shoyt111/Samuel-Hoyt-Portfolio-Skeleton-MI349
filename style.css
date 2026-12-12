@@ -208,7 +208,8 @@ h2{
 
 #projects .project-figure a{
     display: block;
-    aspect-ratio: 4 / 3;
+    width: 100%;
+    height: clamp(12.5rem, 24vw, 18.5rem);
     overflow: hidden;
 }
 
@@ -227,8 +228,7 @@ h2{
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    object-position: top;
+    object-fit: fill;
 }
 
 nav{
