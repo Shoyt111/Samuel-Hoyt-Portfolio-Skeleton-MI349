@@ -548,6 +548,7 @@ main {
     width: fit-content;
 }
 
+/* Styles the OR label between the two contact email links. Ai helped make the=is work but its what you taught ust mostly */
 #contact .email-separator {
     display: block;
     margin: 1rem 0;
@@ -575,11 +576,13 @@ footer p {
     line-height: 1.6;
 }
 
+/* It added this after I dont think this is needed is it */
 footer .credits,
 footer .ai-disclosure {
     color: inherit;
 }
 
+/* Ai walked how to get this to work. Most of the stuff is what you taught us. It just styles the Beaumont Tower callout, placing its image beside the caption. */
 #about .campus-note {
     display: grid;
     grid-template-columns: 5.5rem 1fr;
@@ -604,6 +607,7 @@ footer .ai-disclosure {
     line-height: 1.5;
 }
 
+/*  AI showed me how to do this. What it does is it respects reduced-motion preferences by disabling animations and transitions. */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
