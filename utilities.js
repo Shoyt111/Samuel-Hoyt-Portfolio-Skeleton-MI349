@@ -1,4 +1,5 @@
 const themeToggle = document.getElementById('theme-toggle');
+const themeSlogan = document.getElementById('theme-slogan');
 
 const themes = {
     dark: {
@@ -29,6 +30,8 @@ function applyTheme(theme) {
     root.style.setProperty('--accent-shadow', palette.accentShadow);
     root.style.setProperty('color-scheme', palette.colorScheme);
     document.body.dataset.theme = theme;
+    themeSlogan.textContent = theme === 'dark' ? 'GO GREEN!' : 'GO WHITE!';
+    themeSlogan.dataset.theme = theme;
 
     document.querySelector('meta[name="theme-color"]').setAttribute('content', palette.background);
     themeToggle.textContent = `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`;

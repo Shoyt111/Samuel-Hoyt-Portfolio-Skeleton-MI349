@@ -12,19 +12,17 @@
     <meta property="og:image" content="images/Portfolio_Photo_option_2.JPEG">
     <link rel="stylesheet" href="style.css">
     <title>Samuel Hoyt | Web Design and Cybersecurity Portfolio</title>
-    <script defer src="utilities.js"></script>
+    <script defer src="utilities.js?v=2"></script>
 </head>
 <body data-theme="dark">
     <a class="skip-link" href="#main-content">Skip to main content</a>
+    <p id="theme-slogan" class="theme-slogan" data-theme="dark" aria-live="polite">GO GREEN!</p>
 
     <header>
         <a id="logo" href="#main-content" aria-label="Samuel Hoyt home">
-            <img src="images/MSU_Beaumont_Tower.jpg"
-                 alt="Michigan State University's Beaumont Tower"
-                 width="250"
-                 height="401">
+            <span>SH</span>
         </a>
-        <p class="site-identity"><strong>Samuel Hoyt</strong><span>Information Science student</span></p>
+        <p class="site-identity"><strong>Samuel Hoyt</strong><span>Information Science student at MSU</span></p>
         <nav id="menu" aria-label="Primary navigation">
             <ul>
                 <li><a href="#about">About</a></li>
@@ -58,6 +56,14 @@
             <p>Before attending Michigan State, I was a student at Houston Community College in Houston, Texas. My interest in IT and cybersecurity comes from wanting to understand how computers work and communicate, which kinds of cyber attacks exist, and how technical problems can be diagnosed and resolved. I am actively looking for opportunities in IT or cybersecurity where I can contribute, learn, and grow.</p>
             <p>I have been pursuing certifications such as CompTIA Network+ and plan to pursue A+ and Security+ in the near future. These certifications support my career goals, but they are also a way to expand my knowledge of a field I have always been curious about.</p>
             <p>In my spare time, I enjoy playing video games and watching football and baseball. My favorite professional teams are the Houston Astros and Texans, and I support the Michigan State Spartans in college sports. I grew up in Houston, Texas, and am the youngest of five children.</p>
+            <figure class="campus-note">
+                <img src="images/MSU_Beaumont_Tower.jpg"
+                     alt="Michigan State University's Beaumont Tower"
+                     width="250"
+                     height="401"
+                     loading="lazy">
+                <figcaption><strong>Michigan State University</strong><br>Beaumont Tower marks the site of the campus's first building, College Hall.</figcaption>
+            </figure>
         </section>
 
         <section id="projects" aria-labelledby="projects-heading">
@@ -78,9 +84,16 @@
                 </figure>
                 <div class="project-details">
                     <h4>Process</h4>
-                    <p>Structured content with semantic HTML, applied a responsive CSS layout, and tested keyboard navigation and image descriptions.</p>
+                    <ul>
+                        <li>Structured content with semantic HTML.</li>
+                        <li>Applied a responsive CSS layout.</li>
+                        <li>Tested keyboard navigation and image descriptions.</li>
+                    </ul>
                     <h4>Tools</h4>
-                    <p>HTML, CSS, and browser developer tools.</p>
+                    <ul>
+                        <li>HTML and CSS</li>
+                        <li>Browser developer tools</li>
+                    </ul>
                     <h4>Outcome</h4>
                     <p>Established reusable patterns for accessible headings, spacing, and responsive presentation.</p>
                 </div>
@@ -101,9 +114,17 @@
                 </figure>
                 <div class="project-details">
                     <h4>Process</h4>
-                    <p>Organized image content around a clear hierarchy, designed a scalable grid, and checked composition at multiple screen widths.</p>
+                    <ul>
+                        <li>Organized image content around a clear hierarchy.</li>
+                        <li>Designed a scalable image grid.</li>
+                        <li>Checked composition at multiple screen widths.</li>
+                    </ul>
                     <h4>Tools</h4>
-                    <p>HTML, CSS, image assets, and browser developer tools.</p>
+                    <ul>
+                        <li>HTML and CSS</li>
+                        <li>Image assets</li>
+                        <li>Browser developer tools</li>
+                    </ul>
                     <h4>Outcome</h4>
                     <p>Produced a clean visual experience that balances concise labeling, consistent spacing, and image fidelity.</p>
                 </div>
