@@ -14,6 +14,8 @@
     <title>Samuel Hoyt | Web Design and Cybersecurity Portfolio</title>
     <script defer src="utilities.js?v=2"></script>
 </head>
+
+<!-- Ai helped guide me through each step data-theme sets the starting theme; the skip link aids keyboard navigation, and aria-live announces theme changes. -->
 <body data-theme="dark">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <p id="theme-slogan" class="theme-slogan" data-theme="dark" aria-live="polite">GO GREEN!</p>
@@ -36,7 +38,9 @@
     </header>
 
     <main id="main-content">
+        <!-- AI Suggested I introduce the portfolio with a responsive portrait, career focus, and link to previous work. It said i had to optimize the photos for the pagespeed test and showed me how-->
         <section id="portfolio" aria-labelledby="portfolio-heading">
+            <!-- AI had to help me optimize the photos for the pagespeed test and showed me how to use responsive WebP portrait sources with the original JPEG as a fallback. -->
             <picture>
                 <source type="image/webp"
                         srcset="images/optimized/portrait-400.webp 400w,
@@ -55,14 +59,16 @@
                 <a class="hero-link" href="#projects">View previous work</a>
             </div>
         </section>
-
+        
+        <!-- I guessed how to use aria-labelledby here based on the first example when the AI guided me. -->
         <section id="about" aria-labelledby="about-heading">
             <h2 id="about-heading">About</h2>
-            <p>I am an emerging web designer and an Information Science student at Michigan State University in the <a href="https://comartsci.msu.edu/">College of Communication Arts and Sciences</a>. I am learning the basics of web development and web design, including HTML, CSS, accessibility, and responsive layouts. Across my college career, I have maintained a 3.541 GPA.</p>
+            <p>I am an novice web designer and an Information Science student at Michigan State University in the <a href="https://comartsci.msu.edu/">College of Communication Arts and Sciences</a>. I am learning the basics of web development and web design, including HTML, CSS, accessibility, and responsive layouts. Across my college career, I have maintained a 3.541 GPA.</p>
             <p>Before attending Michigan State, I was a student at Houston Community College in Houston, Texas. My interest in IT and cybersecurity comes from wanting to understand how computers work and communicate, which kinds of cyberattacks exist, and how technical problems can be diagnosed and resolved. I am actively looking for opportunities in IT or cybersecurity where I can contribute, learn, and grow.</p>
             <p>I have been pursuing certifications such as CompTIA Network+ and plan to pursue A+ and Security+ in the near future. These certifications support my career goals, but they are also a way to expand my knowledge of a field I have always been curious about.</p>
             <p>In my spare time, I enjoy playing video games and watching football and baseball. My favorite professional teams are the Houston Astros and Texans, and I support the Michigan State Spartans in college sports. I grew up in Houston, Texas, and am the youngest of five children.</p>
             <figure class="campus-note">
+                <!-- I guessed based of previous AI guidance on sections like these. Ai helped correct mistakes-->
                 <picture>
                     <source type="image/webp"
                             srcset="images/optimized/beaumont-176.webp 176w,
@@ -78,6 +84,7 @@
             </figure>
         </section>
 
+        <!-- I guessed how to use aria-labelledby here based on the first example where I was guided by AI. -->
         <section id="projects" aria-labelledby="projects-heading">
             <h2 id="projects-heading">Projects</h2>
             <article class="case-study">
@@ -86,6 +93,7 @@
                 <p class="project-summary">A static personal site that introduces me through a short bio, a list of favorites, personal goals, and an MSU campus feature.</p>
                 <figure class="project-figure">
                     <a id="HelloWorld" href="images/Hello_world.png" aria-label="View a full-size screenshot of the Hello World Site">
+                        <!-- Guessed how use smaller WebP screenshots with the original PNG as a fallback based off previous AI guidance. AI helped correct what I did wrong -->
                         <picture>
                             <source type="image/webp"
                                     srcset="images/optimized/hello-world-640.webp 640w,
@@ -122,6 +130,7 @@
                 <p class="project-summary">JBBNS presents a personal photo storage site with a display of whats already bee.</p>
                 <figure class="project-figure">
                     <a id="JBBNS" href="images/JBBNS.png" aria-label="View a full-size screenshot of Jbbns">
+                        <!-- Guessed how to set up responsive WebP sources with the original image as a fallback based of previous AI guidance. AI helped correct errors in my attempt. -->
                         <picture>
                             <source type="image/webp"
                                     srcset="images/optimized/jbbns-640.webp 640w,
@@ -155,6 +164,7 @@
             </article>
         </section>
 
+        <!-- I guessed how to use aria-labelledby here based on the first example when the ai guided me. -->
         <section id="contact" aria-labelledby="contact-heading">
             <h2 id="contact-heading">Contact</h2>
             <p>I am currently seeking work in IT or cybersecurity. If you are hiring or would like to connect, you can reach me at either email address below, or find me on LinkedIn or Handshake under the name Samuel Hoyt.</p>
