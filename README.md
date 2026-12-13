@@ -15,6 +15,9 @@ The site also includes a light/dark theme switch that remembers your choice, res
 - index.html is used as the site's homepage.
 - Beaumont Tower photo used on page: [Wikimedia Commons source and license information](https://commons.wikimedia.org/wiki/File:MSU_Beaumont_Tower.jpg)
 - README.md - Project documentation
+- Custom Netlify URL samuelhoyts-portfolio-website.netlify.app
+
+
 
 
 ## AI Use
