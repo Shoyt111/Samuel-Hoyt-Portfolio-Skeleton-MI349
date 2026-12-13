@@ -9,6 +9,8 @@ The site also includes a light/dark theme switch that remembers your choice, res
 ## Samuel Hoyt Portfolio Page Setup and Deployment 
 - Created a repository to store and update code.
 - HTML, CSS, JavaScript used to complete the sites homepage.
+- Made sure text and photos deploy correctly.
+- Had to correct photo sizing so photo text was visible once deployed 
 - Site contains links to MSU websites. Code for links is in index.html
 - index.html is used as the sites homepage.
 - Beaumont Tower photo used on page: [Wikimedia Commons source and license information](https://commons.wikimedia.org/wiki/File:MSU_Beaumont_Tower.jpg)
