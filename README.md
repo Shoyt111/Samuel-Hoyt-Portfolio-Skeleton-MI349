@@ -1,9 +1,9 @@
 # semantic-html-portfolio-skeleton-samuel-hoyt
  I created this portfolio site for my MI 349 web development class. 
 
-This website contains a theme banner that displays "GO GREEN!" or "GO WHITE!" depending on the selected theme, a personalized logo with my initials, navigation links to each section, and a portrait with a short goal message and introduction. It also includes an About section covering my background, education, hobbies, and career goals; project case studies describing their process, tools, and outcomes; and contact information with an invitation to connect.
+This website contains a theme banner that displays "GO GREEN!" or "GO WHITE!" depending on the currently selected theme (light or dark mode, colors on each), a personalized logo with my initials and a circle with inner and outer ring, navigation links to each of the sites sections, and a photo of myself with a short goal message and brief introduction. It also includes an about section covering my personal background, where I received my education, hobbies I enjoy in my spare time, and my career goals; project case studies that describe their process, tools, and outcomes, challenges, what I learned, and what roles I played in the completion of these projects. And finally a section with my contact information with an invitation to connect.
 
-The site also includes a light/dark theme switch that remembers your choice, responsive layouts, and accessibility features such as a skip link, visible keyboard focus, and reduced-motion support.
+The portfilio also includes a light/dark theme switch, responsive layouts, and accessibility features such as a skip link (press tab upon site load not reallys sure it was needed), visible keyboard focus (allows user to tab through the page, highlights what is selected ), and reduced-motion support.
 
 
 ## Samuel Hoyt Portfolio Page Setup and Deployment 
