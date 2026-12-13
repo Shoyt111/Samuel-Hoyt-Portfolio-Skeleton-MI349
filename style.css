@@ -14,12 +14,13 @@
     --font-display: Georgia, "Times New Roman", serif;
 }
 
+/* Minor AI assistance: Replaces the default dark palette with light-theme color variables. I was able to to the color. */
 body[data-theme="light"]{
-    --primary-bg: #fdfcf8;
-    --primary-text: #31572C;
-    --secondary-text: #31572C;
-    --highlight: #fdfcf8;
-    --secondary-bg: #ede8d9;
+    --primary-bg: #FDFCF8;
+    --primary-text: #18453B;
+    --secondary-text: #18453B;
+    --highlight: #FDFCF8;
+    --secondary-bg: #EDE8D9;
     --accent-shadow: rgba(0, 75, 35, .65);
     color-scheme: light;
 }
@@ -32,6 +33,7 @@ body{
     transition: background-color .25s ease, color .25s ease;
 }
 
+/* the clamp function was an AI suggestion: scales the theme banner text with the viewport within readable size limits. */
 .theme-slogan {
     margin: 0;
     padding: .25rem 1rem;
@@ -44,20 +46,23 @@ body{
     text-align: center;
 }
 
+/* Minor AI assistance: Matches the theme banner colors to its current data-theme value. */
 .theme-slogan[data-theme="dark"] {
     background: #FFD60A;
     color: #050505;
 }
 
 .theme-slogan[data-theme="light"] {
-    background: #31572C;
-    color: #fdfcf8;
+    background: #18453B;
+    color: #FDFCF8;
 }
 
+/*This was an AI suggestion: I figured out as much as I could. Keeps the skip link offscreen until it receives keyboard focus. */
 .skip-link {
     position: absolute;
     left: 1rem;
     top: -5rem;
+    /* Ai suggestion for placing the focused link above overlapping page content. */
     z-index: 100;
     padding: .75rem 1rem;
     background: var(--primary-bg);
@@ -66,6 +71,7 @@ body{
     border-radius: 6px;
 }
 
+/* I kind of figured this one out on my own: Moves the skip link into view when it receives focus. */
 .skip-link:focus {
     top: 1rem;
 }
@@ -109,6 +115,7 @@ body{
 
 
 
+/* The AI suggested I use clamp to adjust section headings with the viewport while keeping them within set limits. */
 h2{
     font-size: clamp(1.8rem, 5vw, 3rem);
     font-family: var(--font-display);
@@ -156,6 +163,7 @@ h2{
     }
 }
 
+/*The AI suggested I use clamp to adjust project card padding with the viewport within set limits. */
 #projects article{
     margin: 0;
     padding: clamp(1.25rem, 4vw, 2.25rem);
@@ -165,6 +173,7 @@ h2{
     border: 2px solid var(--secondary-text);
 }
 
+/* The AI suggested I use clamp to adjust project titles with the viewport within set size limits. */
 #projects article h3{
     font-family: var(--font-display);
     font-size: clamp(1.8rem, 4vw, 2.4rem);
@@ -176,6 +185,7 @@ h2{
     font-size: 1.15rem;
 }
 
+/* The AI suggested I use color-mix to mix the theme text color with transparency for a subtle section divider. */
 #projects .project-details {
     border-top: 1px solid color-mix(in srgb, var(--secondary-text) 35%, transparent);
     padding-top: .25rem;
@@ -206,13 +216,14 @@ h2{
     margin: 1rem 0;
 }
 
+/* the AI suggested I use clamp to adjust project screenshot frames with the viewport within set height limits. */
 #projects .project-figure a{
     display: block;
     width: 100%;
     height: clamp(12.5rem, 24vw, 18.5rem);
     overflow: hidden;
 }
-
+/* Based off the figcation element AI helped with earlier, this keeps the project caption compact and readable. */  
 #projects figcaption{
     margin-top: .5rem;
     font-style: italic;
@@ -240,6 +251,7 @@ nav{
     box-shadow: none;
 }
 
+/* Some minor AI coding assistance.Styles the button that switches between light and dark themes. */
 .theme-toggle{
     padding: .65rem 1rem;
     border: 2px solid var(--secondary-text);
@@ -251,10 +263,12 @@ nav{
     cursor: pointer;
 }
 
+/* Taught me what translateY does, though I think you went over this too: it lifts the toggle button one pixel while the pointer hovers over it. */
 .theme-toggle:hover{
     transform: translateY(-1px);
 }
 
+/* AI suggested adding a visible outline to links and the theme toggle when they receive keyboard focus. I guessed until I ran out of ideas then asked for code help. */
 .theme-toggle:focus-visible,
 a:focus-visible{
     outline: 3px solid var(--primary-text);
@@ -283,6 +297,7 @@ nav ul li {
     display: inline-block;
 }
 
+/* The AI suggested I use clamp to adjust navigation text with the viewport while keeping it readable. */
 nav ul li a{
     color: var(--primary-text);
     text-decoration: none;
@@ -291,6 +306,7 @@ nav ul li a{
     display: inline-block;
 }
 
+/*Minor AI assistance: Removes dark-theme shadows from cards and navigation in light mode. */
 body[data-theme="light"] #projects article,
 body[data-theme="light"] nav{
     box-shadow: none;
@@ -310,16 +326,19 @@ header{
     padding-top: 1.25rem;
 }
 
+/* Ai suggested formats the name and student tagline as a compact header identity. I trial and errored the stuff below it until it worked */
 .site-identity {
     margin: 0;
     line-height: 1.2;
 }
 
+/* Places the name and student tagline on separate lines. I kind of trail and errored it until it worked */
 .site-identity strong,
 .site-identity span {
     display: block;
 }
 
+/* The functions should be from your teachings, videos and readings for the most part in all of style.css: Makes the student tagline smaller, spaced, and uppercase. */
 .site-identity span {
     margin-top: .25rem;
     font-size: .75rem;
@@ -410,6 +429,7 @@ main {
     text-align: center;
 }
 
+/* The AI suggested I use clamp to adjust the hero heading with the viewport within set size limits. */
 #portfolio h1 {
     font-family: var(--font-display);
     font-size: clamp(1.65rem, 4vw, 2.75rem);
@@ -437,6 +457,7 @@ main {
 }
 
 @media (min-width: 900px){
+    /* The AI suggested I use clamp to adjust spacing between hero columns with the viewport within set limits. */
     #portfolio{
         grid-template-columns:minmax(0, 0.78fr) minmax(0, 1.22fr);
         align-items: center;
@@ -565,15 +586,7 @@ main {
     text-transform: uppercase;
 }
 
-/* Styles the OR label between the two contact email links. Ai helped make the=is work but its what you taught ust mostly */
-#contact .email-separator {
-    display: block;
-    margin: 1rem 0;
-    font-size: .95rem;
-    font-weight: 700;
-    letter-spacing: .08em;
-}
-
+/* Ai Suggested I add this though im not sure it was needed. It styles the copyright text at the bottom of the contact section. */
 #contact .copyright{
     margin-top: 0;
     font-size: 0.9em;
@@ -600,6 +613,7 @@ footer .ai-disclosure {
 }
 
 /* Ai walked how to get this to work. Most of the stuff is what you taught us. It just styles the Beaumont Tower callout, placing its image beside the caption. */
+/* Adjusts the campus note padding with the viewport within set limits. */
 #about .campus-note {
     display: grid;
     grid-template-columns: 5.5rem 1fr;
@@ -619,6 +633,7 @@ footer .ai-disclosure {
     object-fit: cover;
 }
 
+/* Ai suggested i add this. Figcaption is asscociated with a figure holds the text for the figure in place in this case the Beaumont Tower. Keeps the Beaumont Tower caption compact and readable. */
 #about .campus-note figcaption {
     font-size: .9rem;
     line-height: 1.5;
