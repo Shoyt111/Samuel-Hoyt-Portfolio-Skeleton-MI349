@@ -527,6 +527,7 @@ main {
     width: 100%;
     margin: 0;
     grid-column: 1 / -1;
+    border-bottom-color: var(--secondary-text);
 }
 
 #contact address{
@@ -546,6 +547,22 @@ main {
 #contact address a {
     display: block;
     width: fit-content;
+}
+
+#contact address a + a {
+    margin-top: .75rem;
+}
+
+#contact .contact-group + .contact-group {
+    margin-top: 1.5rem;
+}
+
+#contact .contact-label {
+    margin: 0 0 .5rem;
+    font-size: .95rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
 }
 
 /* Styles the OR label between the two contact email links. Ai helped make the=is work but its what you taught ust mostly */
